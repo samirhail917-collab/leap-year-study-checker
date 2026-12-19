@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leap Year Checker</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:24px;line-height:1.5;color:#1f2328}input,button{font:inherit;padding:10px;margin:6px 6px 6px 0}button{cursor:pointer}#result{font-weight:700;margin-top:16px}</style></head>
+<body><h1>Leap Year Checker</h1><p>Enter a year to check whether it is a leap year with 366 days.</p>
+<label>Year <input id="year" type="number" value="2028"></label><button id="go">Check</button><p id="result" aria-live="polite"></p>
+<script>document.getElementById('go').onclick=()=>{const y=+document.getElementById('year').value,r=document.getElementById('result');if(!Number.isInteger(y)){r.textContent='Please enter a whole-number year.';return}const leap=y%4===0&&(y%100!==0||y%400===0);r.textContent=y+(leap?' is a leap year, so February has 29 days.':' is not a leap year, so February has 28 days.');};</script></body></html>
